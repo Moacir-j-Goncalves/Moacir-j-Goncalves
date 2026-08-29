@@ -194,20 +194,23 @@ Atualmente, atuo como **Analista de Processos Júnior**, trabalhando com **Lean 
 
 ---
 
-### 📊 Estatísticas
+<!-- ### 📊 Estatísticas
 
-## 📊 GitHub em Números
-
-<p align="left">
+<p align="center">
+  <!-- Gráficos externos (podem falhar) -->
   <img 
-    height="200"
-    src="https://github-readme-stats.vercel.app/api?username=Moacir-j-Goncalves&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=Moacir-j-Goncalves&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&locale=pt-br&cache_seconds=60"
   />
 
-<img 
- height="200"
- src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moacir-j-Goncalves&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
-/>
-
+  <img 
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moacir-j-Goncalves&theme=dracula&layout=compact&custom_title=Tecnologias&langs_count=9&cache_seconds=60"
+  />
 </p>
 
+<!-- Fallback confiável: SVGs locais -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/moacir-j-goncalves/moacir-j-goncalves/stats-output/stats.svg" height="150" alt="stats graph" />
+  <img src="https://raw.githubusercontent.com/moacir-j-goncalves/moacir-j-goncalves/languages-output/languages.svg" height="150" alt="languages graph" />
+</div> -->
