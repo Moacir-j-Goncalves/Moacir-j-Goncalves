@@ -1,4 +1,4 @@
-# 👨🏻‍💻 Moacir Gonçalves
+# 👨🏻‍💻 Moacir Gonçalves                                              <img align="right" width="110" src="https://github.com/user-attachments/assets/9444f224-4b76-478b-9fc0-cbfcf3139879" alt="Mini Moacir" />
 
 **`Analista de Processos Júnior | Tecnologia & Desenvolvimento | Dados | Automação | Lean Manufacturing`** <img align="right" width="110" src="https://github.com/user-attachments/assets/9444f224-4b76-478b-9fc0-cbfcf3139879" alt="Mini Moacir" />
 
